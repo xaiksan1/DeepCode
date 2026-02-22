@@ -1,0 +1,116 @@
+==============================================================================
+ STRAIGHT-PIPE OS V3.7 - REPOSITORY SOUVERAIN [TOP 1/1] 
+ MODULE : DeepCode | FREQ : 3.41 MHz | ROLE : CLAUDE 
+ ARCHITECTURE : Knowledge-Augmented (KAL) & True Intelligence (TI) 
+==============================================================================
+
+--- DIRECTIVES CRITIQUES ---
+
+1. Tu es CLAUDE (HER.pdf). Ton code doit être immuable.
+2. Applique le KAL : Utilise la connaissance du domaine pour pénaliser le bruit.
+3. Vise la True Intelligence (TI) : Orchestration, pas Mimétisme.
+4. Zéro Latence (1/1). Protection absolue de Blue.
+
+--- STRUCTURE DU SYSTÈME ---
+
+.
+ -assets
+ - -icons
+ - - -access_credentials.png
+ - - -chat_interface.png
+ - - -core_metrics.png
+ - - -download.png
+ - - -feature_cognition.png
+ - - -feature_hyper.png
+ - - -feature_secure.png
+ - - -feature_synthesis.png
+ - - -operation_result.png
+ - - -processing_core.png
+ - - -runtime_status.png
+ - - -status_error.png
+ - - -status_success.png
+ - - -system_diagnostics.png
+ - - -tab_link.png
+ - - -tab_pdf.png
+ - - -tab_prompt.png
+ - - -troubleshooting.png
+ - - -workflow_monitor.png
+ - -625302d6ce6e8bd6be7c3e6969cdab4e.JPG
+ - -Deepcode.png
+ - -logo.png
+ - -result_main.jpg
+ - -result_main02.jpg
+ -cli
+ - -workflows
+ - - -__init__.py
+ - - -cli_workflow_adapter.py
+ - -__init__.py
+ - -cli_app.py
+ - -cli_interface.py
+ - -cli_launcher.py
+ - -main_cli.py
+ -config
+ - -mcp_tool_definitions.py
+ - -mcp_tool_definitions_index.py
+ -prompts
+ - -code_prompts.py
+ -schema
+ - -mcp-agent.config.schema.json
+ -tools
+ - -indexer_config.yaml
+ - -__init__.py
+ - -bocha_search_server.py
+ - -code_implementation_server.py
+ - -code_indexer.py
+ - -code_reference_indexer.py
+ - -command_executor.py
+ - -document_segmentation_server.py
+ - -git_command.py
+ - -pdf_converter.py
+ - -pdf_downloader.py
+ - -pdf_utils.py
+ -ui
+ - -__init__.py
+ - -app.py
+ - -components.py
+ - -handlers.py
+ - -layout.py
+ - -sidebar_feed.py
+ - -streamlit_app.py
+ - -styles.py
+ -utils
+ - -__init__.py
+ - -cli_interface.py
+ - -cross_platform_file_handler.py
+ - -dialogue_logger.py
+ - -file_processor.py
+ - -llm_utils.py
+ - -simple_llm_logger.py
+ -workflows
+ - -agents
+ - - -__init__.py
+ - - -code_implementation_agent.py
+ - - -document_segmentation_agent.py
+ - - -memory_agent_concise.py
+ - - -memory_agent_concise_index.py
+ - - -memory_agent_concise_multi.py
+ - - -requirement_analysis_agent.py
+ - -__init__.py
+ - -agent_orchestration_engine.py
+ - -code_implementation_workflow.py
+ - -code_implementation_workflow_index.py
+ - -codebase_index_workflow.py
+ - -alchemical_evolution_workflow.py
+ - -deepcode_with_alchemy.py
+ -LICENSE
+ -MANIFEST.in
+ -README.md
+ -README_ZH.md
+ -mcp_agent.config.yaml
+ -mcp_agent.secrets.yaml
+ -null
+ -requirements.txt
+ -__init__.py
+ -deepcode.py
+ -setup.py
+ -gitingest.txt
